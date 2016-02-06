@@ -20,3 +20,15 @@ $ p6 numbers.pl6
 3
 3.1415926
 ```
+```perl6
+# http://perl6intro.com/#_scalars
+say "numerator: ", $rational.numerator;
+say "denominator: ", $rational.denominator;
+say "nude: ", $rational.nude
+```
+Output:
+```sh
+say "numerator: ", $rational.numerator;
+say "denominator: ", $rational.denominator;
+say "nude: ", $rational.nude
+```
