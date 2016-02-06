@@ -19,9 +19,9 @@ James Doe
 
 2. What are some functions available for strings?
 
-*uc will uppercase all characters in a string.
-*chars will return the number of characters in string.
-*flip will return the same string in reverse.
+* uc - will uppercase all characters in a string.
+* chars - will return the number of characters in string.
+* flip - will return the same string in reverse.
 
 ```perl6
 my $name = 'John Doe';
