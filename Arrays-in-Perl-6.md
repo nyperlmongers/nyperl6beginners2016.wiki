@@ -1,5 +1,6 @@
 Basic questions about arrays.
 
+You can define arrays of fixed length, then assign to individual elements.
 ```perl6
 #!/usr/bin/env perl6
 
