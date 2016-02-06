@@ -12,3 +12,11 @@ say $rational;
 say $next;
 say $pi;
 ```
+Output:
+```sh
+$ p6 numbers.pl6 
+6
+1.2
+3
+3.1415926
+```
