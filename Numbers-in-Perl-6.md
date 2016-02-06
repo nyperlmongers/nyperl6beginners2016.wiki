@@ -32,3 +32,11 @@ numerator: 6
 denominator: 5
 nude: (6 5)
 ```
+```perl6
+my $x = 5_00000;
+say q|Type an integer 5_00000; it comes back as: |, $x;
+```
+Output:
+```sh
+Type an integer 5_00000; it comes back as: 500000
+```
