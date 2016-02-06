@@ -28,7 +28,7 @@ say "nude: ", $rational.nude
 ```
 Output:
 ```sh
-say "numerator: ", $rational.numerator;
-say "denominator: ", $rational.denominator;
-say "nude: ", $rational.nude
+numerator: 6
+denominator: 5
+nude: (6 5)
 ```
