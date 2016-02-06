@@ -1,6 +1,6 @@
 Basic information about strings
 
-1. How are strings stored in P6?
+1 How are strings stored in P6?
 
 Strings are stored in a Scalar and are enclosed in single or double quotes.
 ```perl6
@@ -17,7 +17,7 @@ John Doe
 James Doe
 ```
 
-2. What are some functions available for strings?
+2 What are some functions available for strings?
 
 * uc - will uppercase all characters in a string.
 * chars - will return the number of characters in string.
