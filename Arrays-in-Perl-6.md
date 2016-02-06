@@ -27,3 +27,14 @@ Output:
 51
 161
 ```
+```perl6
+my $p = 17;
+my $q = 18;
+say $p.is-prime;
+say $q.is-prime;
+```
+Output:
+```sh
+True
+False
+```
