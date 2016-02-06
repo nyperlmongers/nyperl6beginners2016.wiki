@@ -40,3 +40,27 @@ Output:
 ```sh
 Type an integer 5_00000; it comes back as: 500000
 ```
+Radix notation:  for expressing integers in bases other than base 10:
+```perl6
+my $ox = :8<63>;
+my $hx = :16<a1>;
+
+say $ox;
+say $hx;
+```
+Output:
+```sh
+51
+161
+```
+```perl6
+my $p = 17;
+my $q = 18;
+say $p.is-prime;
+say $q.is-prime;
+```
+Output:
+```sh
+True
+False
+```
