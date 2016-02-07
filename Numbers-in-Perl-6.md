@@ -30,6 +30,7 @@ $ p6 numbers.pl6
 1.2
 3
 3.1415926
+
 (Int)
 (Rat)
 (Rat)
