@@ -23,7 +23,7 @@ say $next.perl;
 say $pi.perl;
 
 ```
-Output:
+_Output:_
 ```sh
 $ p6 numbers.pl6 
 6
@@ -49,17 +49,39 @@ say "nude: ", $rational.nude
 ```
 "nude" = **nu** + **de** (list of **nu**merator and **de**nominator)
 
-Output:
+_Output:_
 ```sh
 numerator: 6
 denominator: 5
 nude: (6 5)
 ```
+"base-repeating" functionality:
+```perl6
+my ($fraction, $non-rep, $repeating);
+$fraction = 19/3;
+($non-rep, $repeating) = ($fraction).base-repeating(10);
+say "non-rep:   <", $non-rep, '>';
+say "repeating: <", $repeating, '>';
+say "";
+$fraction = 17/5;
+($non-rep, $repeating) = ($fraction).base-repeating(10);
+say "non-rep:   <", $non-rep, '>';
+say "repeating: <", $repeating, '>';
+```
+_Output:_
+```sh
+non-rep:   <6.>
+repeating: <3>
+
+non-rep:   <3.4>
+repeating: <>
+```__
+Use of '_' for readability:
 ```perl6
 my $x = 5_00000;
 say q|Type an integer 5_00000; it comes back as: |, $x;
 ```
-Output:
+_Output:_
 ```sh
 Type an integer 5_00000; it comes back as: 500000
 ```
@@ -71,7 +93,7 @@ my $hx = :16<a1>;
 say $ox;
 say $hx;
 ```
-Output:
+_Output:_
 ```sh
 51
 161
@@ -82,7 +104,7 @@ my $q = 18;
 say $p.is-prime;
 say $q.is-prime;
 ```
-Output:
+_Output:_
 ```sh
 True
 False
