@@ -64,3 +64,24 @@ Output:
 True
 False
 ```
+Octals are handled differently from in Perl 5:
+```sh
+$ perl -E 'say 073'
+59
+$ perl6 -e 'say 073'
+Potential difficulties:
+    Leading 0 does not indicate octal in Perl 6.
+    Please use 0o73 if you mean that.
+    at -e:1
+    ------> say 073⏏<EOL>
+73
+$ perl6 -e 'say 0o73'
+59
+```
+But hexadecimals appear to be similar to Perl 6.
+```sh
+$ perl -E 'say 0xa1'
+161
+$ perl6 -e 'say 0xa1'
+161
+```
