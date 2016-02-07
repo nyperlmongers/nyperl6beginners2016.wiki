@@ -47,6 +47,8 @@ say "numerator: ", $rational.numerator;
 say "denominator: ", $rational.denominator;
 say "nude: ", $rational.nude
 ```
+"nude" = **nu** + **de** (list of **nu**merator and **de**nominator)
+
 Output:
 ```sh
 numerator: 6
