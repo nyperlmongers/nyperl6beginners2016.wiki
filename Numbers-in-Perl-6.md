@@ -11,6 +11,17 @@ say $integer;
 say $rational;
 say $next;
 say $pi;
+say '';
+say $integer.WHAT;
+say $rational.WHAT;
+say $next.WHAT;
+say $pi.WHAT;
+say '';
+say $integer.perl;
+say $rational.perl;
+say $next.perl;
+say $pi.perl;
+
 ```
 Output:
 ```sh
@@ -18,6 +29,15 @@ $ p6 numbers.pl6
 6
 1.2
 3
+3.1415926
+(Int)
+(Rat)
+(Rat)
+(Rat)
+
+6
+1.2
+3.0
 3.1415926
 ```
 ```perl6
