@@ -2,9 +2,9 @@
 
 ## Next Meeting
 
-The first Saturday of every month through June. 1pm at [d.b.a.](http://www.yelp.com/biz/d-b-a-new-york-2) (135 1st avenue) in the patio at the back. They do not have a kitchen but you can bring your own food. There's several delis nearby.
+The first Saturday of every month through June. 1pm at [d.b.a.](http://www.yelp.com/biz/d-b-a-new-york-2) (41 1st avenue) in the patio at the back. They do not have a kitchen but you can bring your own food. There are several delis nearby.
 
-The next meeting is March 5.
+The next meeting is Saturday, March 5, 1:00 pm.
 
 ## This Meeting
 
