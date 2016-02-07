@@ -130,3 +130,27 @@ $ perl -E 'say 0xa1'
 $ perl6 -e 'say 0xa1'
 161
 ```
+Transform an integer into the corresponding character:
+```perl6
+say "chr  86: ", chr  86;
+say "chr 186: ", chr 186;
+say "chr 286: ", chr 286;
+say "chr 386: ", chr 386;
+say "";
+say " 86.chr: ",  86.chr;
+say "186.chr: ", 186.chr;
+say "286.chr: ", 286.chr;
+say "386.chr: ", 386.chr;
+```
+_Output:_
+```sh
+chr  86: V
+chr 186: º
+chr 286: Ğ
+chr 386: Ƃ
+
+ 86.chr: V
+186.chr: º
+286.chr: Ğ
+386.chr: Ƃ
+```
