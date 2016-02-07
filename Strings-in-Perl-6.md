@@ -49,5 +49,9 @@ $
 JOHN DOE
 8
 eoD nhoJ
+pass-strasse
+tc=AbC dEf ghI
+tclc=Abc def ghi
+wordcase=Abc Def Ghi
 
 ```
