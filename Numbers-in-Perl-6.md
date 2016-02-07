@@ -154,3 +154,17 @@ chr 386: Ƃ
 286.chr: Ğ
 386.chr: Ƃ
 ```
+The ```expmod`` method takes an integer, raises it to a power, divides it by the modulus, then returns the remainder.
+```perl6
+my ($power, $modulus);
+$integer = 3;
+$power = 4;
+$modulus = 7;
+say "expmod($integer, $power, $modulus): ", expmod($integer, $power, $modulus);
+say $integer ~ '.expmod(' ~ $power ~ ', ' ~ $modulus ~ '): ', $integer.expmod($power, $modulus);
+```
+_Output:_
+```sh
+expmod(3, 4, 7): 4
+3.expmod(4, 7): 4
+```
