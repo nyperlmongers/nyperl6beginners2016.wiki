@@ -10,7 +10,7 @@ my $name2 = "James Doe";
 say $name;
 say $name2;
 ```
-Output:
+_Output:_
 ```sh
 $
 John Doe
@@ -43,7 +43,7 @@ say 'tclc=', $mixed_case.tclc;
 say 'wordcase=', $mixed_case.wordcase;
 ```
 
-Output:
+_Output:_
 ```sh
 $
 JOHN DOE
@@ -98,7 +98,7 @@ say q|$str1.encode('UTF-8')      |, $str1.encode('UTF-8');
 say q|$str1.encode('UTF-16')     |, $str1.encode('UTF-16');
 say q|$str1.encode('ISO-8859-1') |, $str1.encode('ISO-8859-1');
 ```
-Output:
+_Output:_
 ```sh
 chop():
 $str1:              Pass-Straße
@@ -134,5 +134,36 @@ $str1:                     Pass-Straße
 $str1.encode('UTF-8')      utf8:0x<50 61 73 73 2d 53 74 72 61 c3 9f 65>
 $str1.encode('UTF-16')     utf16:0x<50 61 73 73 2d 53 74 72 61 df 65>
 $str1.encode('ISO-8859-1') Blob[uint8]:0x<50 61 73 73 2d 53 74 72 61 df 65>
-
+```
+```perl6
+say 'index and rindex';
+my $str = 'passacaglia and fugue';
+say '      012345678901234567890';
+say '$str: ', $str;
+say q|index $str, 'p':                              |, index $str, 'p';
+say q|index $str, 'u':                              |, index $str, 'u';
+say q|index $str, 'u', 5:                           |, index $str, 'u', 5;
+say q|index $str, 'u', 18:                          |, index $str, 'u', 18;
+say q|index $str, 'x':                              |, index $str, 'x';
+say q|index($str, 'x').defined ?? 'OK' !! 'NOT OK': |, index($str, 'x').defined ?? 'OK' !! 'NOT OK';
+say q|rindex $str, 'p':                             |, rindex $str, 'p';
+say q|rindex $str, 'u':                             |, rindex $str, 'u';
+say q|rindex $str, 'u', 5:                          |, rindex $str, 'u', 5;
+say q|rindex $str, 'x':                             |, rindex $str, 'x';
+```
+_Output:_
+```sh
+index and rindex
+      012345678901234567890
+$str: passacaglia and fugue
+index $str, 'p':                              0
+index $str, 'u':                              17
+index $str, 'u', 5:                           17
+index $str, 'u', 18:                          19
+index $str, 'x':                              Nil
+index($str, 'x').defined ?? 'OK' !! 'NOT OK': NOT OK
+rindex $str, 'p':                             0
+rindex $str, 'u':                             19
+rindex $str, 'u', 5:                          Nil
+rindex $str, 'x':                             Nil
 ```
