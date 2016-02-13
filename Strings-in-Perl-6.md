@@ -53,5 +53,86 @@ pass-strasse
 tc=AbC dEf ghI
 tclc=Abc def ghi
 wordcase=Abc Def Ghi
+```
+```perl6
+my $rv;
+say 'chop():';
+my $str1 = 'Pass-Straße';
+say '$str1:              ', $str1;
+my $str2 = $str1;
+$rv = chop($str2, 3);
+say 'after chop 3 chars: ', $rv;
+say '';
+say 'chomp():';
+my $line1 = "foobar\n";
+say '$line1:        ', "<$line1>";
+$rv = chomp($line1);
+say 'after chomp(): ', $rv;
+my $line2 = "DOS\r\n";
+say '$line2:        ', "<$line2>";
+$rv = chomp($line2);
+say 'after chomp(): ', $rv;
+say '';
+say 'From http://doc.perl6.org/type/Str#method_unival:';
+say "'unival' returns numeric value of first codepoint, or NaN if not numeric";
+say "'75'.unival: ", '75'.unival;
+say "'¾'.unival:  ", '¾'.unival;
+say "'A'.unival:  ", 'A'.unival;
+say "";
+say "'univals' returns list of numeric values of codepoints; NaN if not numeric";
+say "'75¾A'.univals: ", '75¾A'.univals;
+say "";
+say "perl6 has no 'length' function; normally we would use 'chars' instead";
+say "usually, a grapheme is a character";
+```
+(http://doc.perl6.org/type/Str#method_length)
+```perl6
+say 'DOS' ~ '     ', chars('DOS');
+say 'DOS\n' ~ '   ', chars("DOS\n");
+say 'DOS\r\n' ~ ' ', chars("DOS\r\n");
+say '¾' ~ '       ', chars('¾');
+say "";
+say 'encode function returns Blob:';
+say q|$str1:                     |, $str1;
+say q|$str1.encode('UTF-8')      |, $str1.encode('UTF-8');
+say q|$str1.encode('UTF-16')     |, $str1.encode('UTF-16');
+say q|$str1.encode('ISO-8859-1') |, $str1.encode('ISO-8859-1');
+```
+Output:
+```sh
+chop():
+$str1:              Pass-Straße
+after chop 3 chars: Pass-Str
+
+chomp():
+$line1:        <foobar
+>
+after chomp(): foobar
+$line2:        <DOS
+>
+after chomp(): DOS
+
+(http://doc.perl6.org/type/Str#method_unival)
+'unival' returns numeric value of first codepoint, or NaN if not numeric
+'75'.unival: 7
+'¾'.unival:  0.75
+'A'.unival:  NaN
+
+'univals' returns list of numeric values of codepoints; NaN if not numeric
+'75¾A'.univals: (7 5 0.75 NaN)
+
+perl6 has no 'length' function; normally we would use 'chars' instead
+usually, a grapheme is a character
+(http://doc.perl6.org/type/Str#method_length)
+DOS     3
+DOS\n   4
+DOS\r\n 4
+¾       1
+
+encode function returns Blob:
+$str1:                     Pass-Straße
+$str1.encode('UTF-8')      utf8:0x<50 61 73 73 2d 53 74 72 61 c3 9f 65>
+$str1.encode('UTF-16')     utf16:0x<50 61 73 73 2d 53 74 72 61 df 65>
+$str1.encode('ISO-8859-1') Blob[uint8]:0x<50 61 73 73 2d 53 74 72 61 df 65>
 
 ```
