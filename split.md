@@ -86,3 +86,46 @@ $ perl6 split_char_class_delimiter.pl
 Explanation?
 
 **Optional Named Parameters**
+```perl6
+say "split on a pattern; :skip-empty:";
+@rv = $str.split(/<[tri]>/, :skip-empty); print "<$_>" for @rv; print "\n";
+say '';
+say "split on the empty string; :skip-empty:";
+@rv = $str.split('', :skip-empty); print "<$_>" for @rv; print "\n";
+say '';
+say "split on single-character delimiter found in string; also return the delimiter via ':v':";
+@rv = split('t', $str, :v); print "<$_>" for @rv; print "\n";
+say '';
+say "split on a pattern; also return the delimiter via ':v':";
+@rv = $str.split(/<[tri]>/, :v); print "<$_>" for @rv; print "\n";
+say '';
+say "split on any of a list of delimiters found in string; use < > to denote list";
+say "also return index of delimiter via ':k':";
+@rv = split(<t i>, $str, :k); print "<$_>" for @rv; print "\n";
+say '';
+say "split on any of a list of delimiters found in string; use < > to denote list";
+say "also return both index of delimiter and delimiter via ':kv':";
+@rv = split(<t i>, $str, :kv); print "<$_>" for @rv; print "\n";
+```
+_Output:_
+```sh
+split on a pattern; :skip-empty:
+<Th><s ><s a s><ng ><o be spl>
+
+split on the empty string; :skip-empty:
+<T><h><i><s>< ><i><s>< ><a>< ><s><t><r><i><n><g>< ><t><o>< ><b><e>< ><s><p><l><i><t>
+
+split on single-character delimiter found in string; also return the delimiter via ':v':
+<This is a s><t><ring ><t><o be spli><t><>
+
+split on a pattern; also return the delimiter via ':v':
+<Th><i><s ><i><s a s><t><><r><><i><ng ><t><o be spl><i><><t><>
+
+split on any of a list of delimiters found in string; use < > to denote list
+also return index of delimiter via ':k':
+<Th><1><s ><1><s a s><0><r><1><ng ><0><o be spl><1><><0><>
+
+split on any of a list of delimiters found in string; use < > to denote list
+also return both index of delimiter and delimiter via ':kv':
+<Th><1><i><s ><1><i><s a s><0><t><r><1><i><ng ><0><t><o be spl><1><i><><0><t><>
+```
