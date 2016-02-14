@@ -132,6 +132,7 @@ also return index of delimiter via ':k':
 split on any of a list of delimiters found in string; use < > to denote list
 also return both index of delimiter and delimiter via ':kv':
 <Th><1><i><s ><1><i><s a s><0><t><r><1><i><ng ><0><t><o be spl><1><i><><0><t><>
+
 split on any of a list of delimiters found in string; use < > to denote list
 also return both index of delimiter and delimiter as a Pair via ':p':
 <Th><1	i><s ><1	i><s a s><0	t><r><1	i><ng ><0	t><o be spl><1	i><><0	t><>
