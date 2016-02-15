@@ -12,7 +12,7 @@ class BlackMage {
 
 How do you define **scalar** and **list** **attributes** for a class ?
 
-_**Attributes** are declared with a **'has'** keyword followed by the attribute name.Like Scalars and Arrays in Perl 6 a scalar attribute is defined with a **'$'** sigil  and array attributes are defined with a **'@'** sigil both followed by an attribute name.As documented in [Perl 6 Class Tutorial](https://doc.perl6.org/language/classtut) the **"."** character in the attribute name is a twigil ( second sigil ) that will both declare an attribute and a read-only accessor method by the same name as the attribute._
+_**Attributes** are declared with a **'has'** keyword followed by the attribute name.Like Scalars and Arrays in Perl 6 a scalar attribute is defined with a **'$'** sigil  and array attributes are defined with a **'@'** sigil both followed by an attribute name.As documented in [Perl 6 Class Documentation](http://doc.perl6.org/syntax/class) the **"."** character in the attribute name is a twigil ( second sigil ) that will both declare an attribute and a read-only accessor method by the same name as the attribute.To declare an attribute without an accessor you can use the **"!"** twigil._
 
 ```perl6
 class BlackMage{
