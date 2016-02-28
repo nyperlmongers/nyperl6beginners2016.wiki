@@ -41,6 +41,34 @@ say '';
 say "method format";
 say q|$comb.comb(7, 2);|;
 @rv = $comb.comb(7, 2); print "<$_>" for @rv; print "\n";
+say '';
+say '';
+my $ncomb = 'This is a different string to be combed triumphantly';
+say q|$ncomb:                    |, $ncomb;
+say '';
+say "comb on multiple-character string matcher -- 'tri' -- found in string:";
+say q|comb('tri', $ncomb);|;
+@rv = comb('tri', $ncomb); print "<$_>" for @rv; print "\n";
+say '';
+say "comb on multiple-character pattern matcher -- 'tri' -- found in string:";
+say q|comb(/tri/, $ncomb);|;
+@rv = comb(/tri/, $ncomb); print "<$_>" for @rv; print "\n";
+say '';
+say "integer '1' as matcher for comb()";
+say q|comb(1, $ncomb);|;
+@rv = comb(1, $ncomb); print "<$_>" for @rv; print "\n";
+say '';
+say "integer '7' as matcher for comb()";
+say q|comb(7, $ncomb);|;
+@rv = comb(7, $ncomb); print "<$_>" for @rv; print "\n";
+say '';
+say "limit the number of fields returned by comb()";
+say q|comb(7, $ncomb, 2);|;
+@rv = comb(7, $ncomb, 2); print "<$_>" for @rv; print "\n";
+say '';
+say "method format";
+say q|$ncomb.comb('tri');|;
+@rv = $ncomb.comb('tri'); print "<$_>" for @rv; print "\n";
 ```
 _Output:_
 ```sh
@@ -82,4 +110,31 @@ comb(7, $comb, 2);
 method format
 $comb.comb(7, 2);
 <This is>< a stri>
+
+$ncomb:                    This is a different string to be combed triumphantly
+
+comb on multiple-character string matcher -- 'tri' -- found in string:
+comb('tri', $ncomb);
+<tri><tri>
+
+comb on multiple-character pattern matcher -- 'tri' -- found in string:
+comb(/tri/, $ncomb);
+<tri><tri>
+
+integer '1' as matcher for comb()
+comb(1, $ncomb);
+<T><h><i><s>< ><i><s>< ><a>< ><d><i><f><f><e><r><e><n><t>< ><s><t><r><i><n><g>< ><t><o>< ><b><e>< ><c><o><m><b><e><d>< ><t><r><i><u><m><p><h><a><n><t><l><y>
+
+integer '7' as matcher for comb()
+comb(7, $ncomb);
+<This is>< a diff><erent s><tring t><o be co><mbed tr><iumphan><tly>
+
+limit the number of fields returned by comb()
+comb(7, $ncomb, 2);
+<This is>< a diff>
+
+method format
+$ncomb.comb('tri');
+<tri><tri>
+
 ```
