@@ -9,7 +9,7 @@ my @array[10];
 @array[3] = 'string';
 say @array;
 ```
-Output:
+_Output:_
 ```sh
 $ perl6 array.pl6 
 [7 (Any) (Any) string (Any) (Any) (Any) (Any) (Any) (Any)]
